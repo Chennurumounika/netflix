@@ -1,0 +1,628 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #000;
+    color: #fff;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+    padding: 18px 45px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo {
+    color: #e50914;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 50px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.nav-links li {
+    transition: 0.2s;
+}
+
+.nav-links li:hover {
+    color: #fff;
+}
+
+
+/* NAV RIGHT ICONS */
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon {
+    font-size: 18px;
+    color: #fff;
+    transition: 0.2s;
+}
+
+.icon:hover {
+    color: #e50914;
+}
+
+.notify {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -7px;
+    right: -8px;
+    background-color: #e50914;
+    color: white;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+
+/* PROFILE */
+
+.profile {
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    background-color: #e50914;
+    display: grid;
+    font-weight: bold;
+    justify-content: center;
+    align-content: center;
+}
+
+
+/* BANNER */
+
+.banner {
+    height: 84vh;
+    background: url("https://wallpapers.com/images/featured/stranger-things-dkttxahzpl44tbsa.jpg");
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    margin-top: 70px;
+}
+
+.banner-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.2));
+}
+
+.banner-content {
+    position: relative;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.banner-title {
+    font-size: 55px;
+    font-weight: 900;
+    margin-bottom: 15px;
+}
+
+.banner-desc {
+    color: #ddd;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.banner-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    padding: 12px 22px;
+    font-size: 15px;
+    border-radius: 4px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    /* gap: 8px; */
+}
+
+.play {
+    background: white;
+    color: black;
+}
+
+.info {
+    background: rgba(109, 109, 110, 0.7);
+    color: white;
+}
+
+
+/* ROWS */
+
+.rows {
+    padding: 35px 45px;
+}
+
+.row {
+    margin-bottom: 35px;
+}
+
+.row-title {
+    font-size: 24px;
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+
+.row-posters {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.row-posters::-webkit-scrollbar {
+    height: 7px;
+}
+
+.row-posters::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 20px;
+}
+
+
+/* POSTERS */
+
+.poster {
+    min-width: 220px;
+    height: 120px;
+    border-radius: 6px;
+    background-size: cover;
+    background-position: center;
+    transition: 0.25s;
+}
+
+.poster:hover {
+    transform: scale(1.12);
+    border: 2px solid #e50914;
+}
+
+
+/* Continue Watching
+
+.continue-card {
+    /* min-width: 220px; 
+} */
+
+.progress {
+    height: 4px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    margin-top: 6px;
+    overflow: hidden;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    background: #e50914;
+}
+
+
+/* Netflix Footer */
+
+.netflix-footer {
+    padding: 60px 45px 30px;
+    border-top: 1px solid #222;
+    color: #aaa;
+}
+
+.social {
+    display: flex;
+    gap: 18px;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.social i {
+    transition: 0.2s;
+}
+
+.social i:hover {
+    color: #fff;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px 25px;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: #aaa;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+
+/* Poster images */
+
+.p1 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.uv6z5avhb_j7ZiTNDkNsNQHaEI?rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+
+.p2 {
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.IphjpNNlA5FwyWhFvQVsSQHaEI?rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+
+.p10 {
+    background-image: url("https://flxt.tmsimg.com/assets/p18829068_b_h9_aa.jpg");
+}
+
+.p4 {
+    background-image: url("https://i.ytimg.com/vi/X3qYg26X9zc/maxresdefault.jpg");
+}
+
+.p5 {
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.eEqBYh6Xl8yHVY0zCv63swHaDt?pid=Api&P=0&h=180");
+}
+
+.p6 {
+    background-image: url("https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2022/09/squid-game-1-1664032214.jpg");
+}
+
+.p7 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.3vLeyM0qw9rqrmR2df3nJAHaD8?pid=Api&P=0&h=180");
+}
+
+.p8 {
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.5oO28CsojLEk05JtlZrt0wHaD5?pid=Api&P=0&h=180");
+}
+
+.p9 {
+    background-image: url("https://wallpapers.com/images/featured/sweet-home-netflix-vbi35yf1f5001sj4.jpg");
+}
+
+.p3 {
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.BVcTf9KidEVsgUb2JoRJmAHaFj?pid=Api&P=0&h=180");
+}
+
+.p11 {
+    background-image: url("https://images4.alphacoders.com/658/658464.jpg");
+}
+
+.p12 {
+    background-image: url("https://image.tmdb.org/t/p/original/x4hD8r2lW7x7xCL5dBcMoBmi0FU.jpg");
+}
+
+.p13 {
+    background-image: url("https://static1.colliderimages.com/wordpress/wp-content/uploads/2022/02/Peaky-Blinders-Cast-and-Character-Guide.jpg");
+}
+
+.p14 {
+    background-image: url("https://hiitsmeabigail.files.wordpress.com/2019/09/it-poster.jpg");
+}
+
+.p15 {
+    background-image: url("https://m.media-amazon.com/images/M/MV5BZDU4ZjQ0MTItODg3Ni00ZjdhLWE5MDctZDcxNTFiNGVlZTE4XkEyXkFqcGc@._V1_QL75_UX444_.jpg");
+}
+
+.p16 {
+    background-image: url("https://assets-a1.kompasiana.com/items/album/2022/03/12/1-622cc86a80a65a029e551202.jpg?t=o&v=1200");
+}
+
+.p17 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.aRL-OMeFbPQSUWo0R5MvVAHaEK?pid=Api&P=0&h=180");
+}
+
+.p18 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.lD2JvpVbtrdX5a-U6Ng89AHaEo?pid=Api&P=0&h=180");
+}
+
+.p19 {
+    background-image: url("https://timesofindia.indiatimes.com/photo/82067339/size-865489/82067339.jpg");
+}
+
+.p20 {
+    background-image: url("https://cdn.123telugu.com/content/wp-content/uploads/2025/09/OG-2-1.webp");
+}
+
+.p21 {
+    background-image: url("https://i.ytimg.com/vi/F2-IhykHDYc/maxresdefault.jpg");
+}
+
+.p22 {
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.EZtjVlSKWVaNTNC0U_sOIQHaEK?pid=Api&P=0&h=180");
+}
+
+.p23 {
+    background-image: url("https://images.moneycontrol.com/static-mcnews/2025/03/20250313060832_Court-review.jpg");
+}
+
+.p24 {
+    background-image: url("https://images.ottplay.com/images/kalki-2898-ad-official-poster-1719582068.jpg");
+}
+
+.p25 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.a4emD6v45cWJe5z_nSn7mQHaEK?pid=Api&P=0&h=180");
+}
+
+.p26 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.a80vJ6dJKLlCNnXzakUIwwHaEK?pid=Api&P=0&h=180");
+}
+
+.p27 {
+    background-image: url("https://tse4.mm.bing.net/th/id/OIF.nAT94Vqzjh4lL12LnIM91w?pid=Api&P=0&h=180");
+}
+
+.p28 {
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.YQJw64VmaB_XiSvv859n7gHaEK?pid=Api&P=0&h=180");
+}
+
+.p29 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.xP0V6FeBjOwnuaNJrtiseAHaEK?pid=Api&P=0&h=180");
+}
+
+.p30 {
+    background-image: url("https://i.ytimg.com/vi/cwJtNK7TuxY/maxresdefault.jpg");
+}
+
+.p31 {
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.pmAeOWYl2cuTR9aXZyyzIgHaEK?pid=Api&P=0&h=180");
+}
+
+.p32 {
+    background-image: url("https://thumb.viva.id/intipseleb/663x372/2024/02/21/65d596dc85fea-find-yourself.jpg");
+}
+
+.p33 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.Y4Z7zxZGFim_PXdmcKJhygHaEK?pid=Api&P=0&h=1800");
+}
+
+.p34 {
+    background-image: url("https://shabdsanchi.com/wp-content/uploads/2025/09/Netflix-Kurukshetra-Animated-Web-Series-1024x576.jpg");
+}
+
+.p35 {
+    background-image: url("https://image.api.playstation.com/vulcan/ap/rnd/202211/0914/TvcIHkYqqln1RGbaFqBeuFp6.jpg");
+}
+
+.p36 {
+    background-image: url("https://www.xfdrmag.net/wp-content/uploads/2017/10/young-sheldon.png");
+}
+
+.p37 {
+    background-image: url("https://vviptimes.com/wp-content/uploads/2025/11/His__Hers_Netflixs_upcoming_thriller_Image_via_Netflix_44kb.webp");
+}
+
+.p38 {
+    background-image: url("https://images.entertainment.ie/media/hDIfwGegfVPG3hIffjQ7mgVQRsJ.jpg?w=1280&h=768&q=low");
+}
+
+.p39 {
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.BuTLJh4sypd097eVvasFNgHaEK?pid=Api&P=0&h=180");
+}
+
+.p40 {
+    background-image: url("https://cdn.123telugu.com/content/wp-content/uploads/2025/10/Bison-eng-2.webp");
+}
+
+.p41 {
+    background-image: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxeYROnmBHmWKqlX0DvsrK9UWLbji2H6cEtdw319cXwjDpqd-4jUx95c8rw8jCGqWnXF1LgKQKDI4hCdbmUZ-K0Zhbd_M5mXnv3lfme4ON6-mll4i8el49TCkJBnP7tdfom3TDEGFh3CA1zxdGJdcdGWLPBGqnWG70Si31qyzVmwWE33U2U6PEX4RalQ/w1600/Animal-movie-review-1600x900.jpg");
+}
+
+.p42 {
+    background-image: url("https://i.ytimg.com/vi/2wqljo5j97s/maxresdefault.jpg");
+}
+
+.p43 {
+    background-image: url("https://images.hindustantimes.com/tech/img/2024/12/05/1600x900/Amaran_OTT_release_1732710735411_1733374221065.jpg");
+}
+
+.p44 {
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.xewmwhM03X8siC4n8HrksgHaDt?pid=Api&P=0&h=180");
+}
+
+.p45 {
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.w3zTfqEV1gTHmBklS1jYbgHaDt?pid=Api&P=0&h=180");
+}
+
+.p46 {
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.ms_TM0EhkZAHhWf4lrOPRAHaD3?pid=Api&P=0&h=180");
+}
+
+.p47 {
+    background-image: url("https://picsum.photos/id/1080/600/350");
+}
+
+.p48 {
+    background-image: url("https://picsum.photos/id/1081/600/350");
+}
+
+.p49 {
+    background-image: url("https://picsum.photos/id/1082/600/350");
+}
+
+.p50 {
+    background-image: url("https://picsum.photos/id/1083/600/350");
+}
+
+.p51 {
+    background-image: url("https://picsum.photos/id/1084/600/350");
+}
+
+.p52 {
+    background-image: url("https://picsum.photos/id/1085/600/350");
+}
+
+.p53 {
+    background-image: url("https://picsum.photos/id/1087/600/350");
+}
+
+.p54 {
+    background-image: url("https://picsum.photos/id/1088/600/350");
+}
+
+.p55 {
+    background-image: url("https://picsum.photos/id/1089/600/350");
+}
+
+.p56 {
+    background-image: url("https://liveindia.tv/wp-content/uploads/2025/01/Chhaava-trailer.jpg");
+}
+
+.p57 {
+    background-image: url("https://wallpaperaccess.com/full/14310583.jpg");
+}
+
+.p58 {
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.nlDKN5kxSSN_dkCGC-prfAHaEK?pid=Api&P=0&h=180");
+}
+
+
+/* NEW posters p75 - p100 */
+
+.p75 {
+    background-image: url("https://picsum.photos/id/1111/600/350");
+}
+
+
+/* .p76 {
+    background-image: url("https://picsum.photos/id/1112/600/350");
+}
+
+.p77 {
+    background-image: url("https://picsum.photos/id/1113/600/350");
+}
+
+.p78 {
+    background-image: url("https://picsum.photos/id/1114/600/350");
+}
+
+.p79 {
+    background-image: url("https://picsum.photos/id/1115/600/350");
+}
+
+.p80 {
+    background-image: url("https://picsum.photos/id/1116/600/350");
+} */
+
+
+/* .p81 {
+    background-image: url("https://picsum.photos/id/1117/600/350");
+}
+
+.p82 {
+    background-image: url("https://picsum.photos/id/1118/600/350");
+}
+
+.p83 {
+    background-image: url("https://picsum.photos/id/1119/600/350");
+}
+
+.p84 {
+    background-image: url("https://picsum.photos/id/1120/600/350");
+}
+
+.p85 {
+    background-image: url("https://picsum.photos/id/1121/600/350");
+} */
+
+
+/* .p86 {
+    background-image: url("https://picsum.photos/id/1122/600/350");
+}
+
+.p87 {
+    background-image: url("https://picsum.photos/id/1123/600/350");
+}
+
+.p88 {
+    background-image: url("https://picsum.photos/id/1124/600/350");
+}
+
+.p89 {
+    background-image: url("https://picsum.photos/id/1125/600/350");
+}
+
+.p90 {
+    background-image: url("https://picsum.photos/id/1126/600/350");
+}
+
+.p91 {
+    background-image: url("https://picsum.photos/id/1127/600/350");
+}
+
+.p92 {
+    background-image: url("https://picsum.photos/id/1128/600/350");
+} */
+
+.p93 {
+    background-image: url("https://i.ytimg.com/vi/lbzqGFrTsSk/maxresdefault.jpg");
+}
+
+.p100 {
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.r_TSh6uk325a_7AFjp4enQHaEK?pid=Api&P=0&h=180");
+}
+
+.p97 {
+    background-image: url("https://i.pinimg.com/originals/d5/1a/9a/d51a9aa95c59aa41e1031b449a430162.jpg");
+}
+
+.p96 {
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.DgszOkL9twdW5iKXXDGKkQHaEl?pid=Api&P=0&h=180");
+}
+
+.p95 {
+    background-image: url("https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4792/1718990314792-h");
+}
+
+.p98 {
+    background-image: url("https://i.ytimg.com/vi/qM-AsJHXIiI/maxresdefault.jpg");
+}
+
+.p99 {
+    background-image: url("hhttps://www.indiaherald.com/ImageStore/images/movies/movies_wallpapers/pisachi-movie-latest-posters1.jpg");
+}
+
+.p94 {
+    background-image: url("https://popcornreviewss.com/wp-content/uploads/2023/05/Virupaksha-2023-Action-Mystery-Telugu-Review.jpg");
+}
